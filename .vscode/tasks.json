@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build and Run C++ (Silent, input/output)",
+      "type": "shell",
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "C:/msys64/mingw64/bin/g++.exe -std=c++17 -Wall -Wextra -g \"${file}\" -o program.exe && program.exe < input.txt > output.txt"
+      ],
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "presentation": {
+        "reveal": "never",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
+
